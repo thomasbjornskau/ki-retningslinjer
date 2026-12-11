@@ -115,8 +115,8 @@ Når du lager en tilpasset assistent:
 
 KI-agenter kan spare mye tid, men feil får større konsekvenser når en agent kan handle. Risikoen avhenger av fire forhold: hvilke **data** agenten får se, hvilke **handlinger** den kan utføre (lese, skrive, slette, sende, kjøre kode), hvilke **tilganger og påloggingsdetaljer** den bruker, og **hvor** den kjører (for eksempel på din egen maskin, med tilgang til filene dine).
 
-- **Du kan bruke** agenter som bare arbeider med offentlig tilgjengelig informasjon og ikke gjør annet enn å lage utkast og resultater til deg, på samme vilkår som ekstern KI.
-- **Avklar med sikkerhetssenteret før bruk** dersom agenten skal kobles til SSBs systemer, få tilgang til intern informasjon eller lokale filer, bruke dine påloggingsdetaljer eller utføre handlinger utenfor din egen arbeidsflate.
+- **Du kan bruke** agenter som bare arbeider med offentlig tilgjengelig informasjon, på samme vilkår som ekstern KI. Det gjelder også når agenten handler på dine egne kontoer utenfor SSB, for eksempel publiserer offentlig innhold i et personlig kodelager.
+- **Avklar med sikkerhetssenteret før bruk** dersom agenten skal kobles til SSBs systemer, få tilgang til intern informasjon, bruke dine SSB-påloggingsdetaljer eller -kontoer, eller lese og skrive filer på en SSB-maskin.
 - **Alltid:** Et menneske godkjenner handlinger som får virkning for andre (sende, publisere, slette, endre data). Gi aldri en agent passord, nøkler eller tokens utover det som er avklart. Vær oppmerksom på at innhold agenten leser – nettsider, dokumenter, e-post – kan inneholde skjulte instrukser (instruksjonsinjeksjon).
 
 ### 5.5 Informasjonsmatrise
