@@ -17,7 +17,7 @@ Retningslinjene gjelder for alle ansatte, innleide og konsulenter som utfører a
 - KI-funksjoner i andre systemer og tjenester SSB bruker
 - utvikling og anskaffelse av KI-løsninger, også tilpassede assistenter og maskinlæringsmodeller
 
-Retningslinjene er overordnet. Underliggende retningslinjer for bestemte verktøy og bruksområder utfyller dem (punkt 11). En underliggende retningslinje kan stille strengere krav, men ikke åpne for bruk som disse retningslinjene ikke tillater, uten at prosedyreeier har godkjent det.
+Retningslinjene er overordnet. Underliggende retningslinjer for bestemte verktøy og bruksområder utfyller dem ([punkt 11](#11-ansvar-forvaltning-og-underliggende-retningslinjer)). En underliggende retningslinje kan stille strengere krav, men ikke åpne for bruk som disse retningslinjene ikke tillater, uten at prosedyreeier har godkjent det.
 
 ## 2. Regelverk og forankring
 
@@ -41,12 +41,12 @@ Det viktigste for SSB:
 2. **Noen former for KI-bruk er forbudt** (artikkel 5), blant annet å utlede følelser hos ansatte på arbeidsplassen, manipulerende teknikker og sosial poenggiving.
 3. **Høyrisiko-KI** (vedlegg III) omfatter blant annet KI brukt i rekruttering og i beslutninger om ansattes arbeidsforhold, og KI som avgjør tilgang til offentlige tjenester og ytelser. Slik bruk utløser strenge krav. Etter omnibus-endringene gjelder kravene i EU fra 2. desember 2027.
 4. **Åpenhetsplikter** (artikkel 50): Folk skal vite når de samhandler med KI. Kunstig laget bilde-, lyd- og videoinnhold som kan oppfattes som ekte, skal merkes. KI-generert tekst som publiseres for å informere allmennheten om saker av allmenn interesse, skal merkes, med mindre den er gjennomgått av mennesker og noen har redaksjonelt ansvar. Pliktene gjelder i EU fra 2. august 2026.
-5. **KI-kompetanse** (artikkel 4): Virksomheter som bruker KI, skal sette i verk tiltak som støtter KI-kompetansen hos ansatte som bruker eller drifter KI-systemer. Se punkt 9.
-6. **Roller.** Når SSB tar i bruk KI-tjenester som andre har laget, er SSB *idriftsetter*. Når SSB selv utvikler et KI-system og tar det i bruk i eget navn – også bare internt – kan SSB bli *leverandør*, med langt flere plikter. Dette er særlig relevant for egenutviklede assistenter, agenter og maskinlæringsmodeller i statistikkproduksjonen (punkt 8).
+5. **KI-kompetanse** (artikkel 4): Virksomheter som bruker KI, skal sette i verk tiltak som støtter KI-kompetansen hos ansatte som bruker eller drifter KI-systemer. Se [punkt 9](#9-kompetanse), kompetanse.
+6. **Roller.** Når SSB tar i bruk KI-tjenester som andre har laget, er SSB *idriftsetter*. Når SSB selv utvikler et KI-system og tar det i bruk i eget navn – også bare internt – kan SSB bli *leverandør*, med langt flere plikter. Dette er særlig relevant for egenutviklede assistenter, agenter og maskinlæringsmodeller i statistikkproduksjonen ([punkt 8](#8-nye-ki-anvendelser-utvikling-og-risikovurdering)).
 
 ### 2.2 Regjeringens veileder
 
-Digitaliserings- og forvaltningsdepartementets veileder *KI-assistenter i arbeidslivet – en praktisk guide* (juni 2025) er et nyttig støtteverktøy, særlig ved innføring av nye KI-løsninger. Inndelingen i punkt 5 følger veilederens tre nivåer: åpen plattform (nivå 1), integrert i eget IT-miljø (nivå 2) og tilpasset KI-assistent (nivå 3).
+Digitaliserings- og forvaltningsdepartementets veileder *KI-assistenter i arbeidslivet – en praktisk guide* (juni 2025) er et nyttig støtteverktøy, særlig ved innføring av nye KI-løsninger. Inndelingen i [punkt 5](#5-typer-ki-verkty-og-hva-du-kan-dele) følger veilederens tre nivåer: åpen plattform (nivå 1), integrert i eget IT-miljø (nivå 2) og tilpasset KI-assistent (nivå 3).
 
 ## 3. Prinsipper
 
@@ -54,9 +54,9 @@ Prinsippene gjelder all KI-bruk i SSB. De er krav, ikke råd.
 
 1. **Du har ansvaret.** Du er ansvarlig for innhold du bruker videre, og for oppgaver og handlinger du lar KI utføre på dine vegne. KI kan ikke stå som ansvarlig for noe.
 2. **Kontroller før du bruker.** Fakta, tall og kildehenvisninger skal verifiseres. Kode skal testes og kvalitetssikres. Tall som inngår i offisiell statistikk, skal alltid kunne spores til kilden, aldri til et KI-svar. Språkhjelp og idéer kan brukes friere, så lenge du vurderer troverdighet og kildegrunnlag.
-3. **Riktig verktøy for riktig informasjon.** Hva du kan dele, avhenger av hvilket verktøy du bruker (punkt 5). Del ikke mer enn formålet krever. Anonymiser eller bruk fiktive eller syntetiske data der det er mulig.
+3. **Riktig verktøy for riktig informasjon.** Hva du kan dele, avhenger av hvilket verktøy du bruker ([punkt 5](#5-typer-ki-verkty-og-hva-du-kan-dele)). Del ikke mer enn formålet krever. Anonymiser eller bruk fiktive eller syntetiske data der det er mulig.
 4. **Taushetsbelagte opplysninger om statistiske enheter skal ikke inn i KI-assistenter.** Unntak gjelder bare løsninger som er særskilt godkjent for dette i produksjonsmiljøet.
-5. **Vær åpen om bruken.** Merk der punkt 7 krever det. Fortell kolleger når KI har hatt en vesentlig rolle i et forslag, et dokument eller en analyse.
+5. **Vær åpen om bruken.** Merk der [punkt 7](#7-merking-og-apenhet) (merking og åpenhet) krever det. Fortell kolleger når KI har hatt en vesentlig rolle i et forslag, et dokument eller en analyse.
 6. **Ingen fotorealistiske KI-bilder til ekstern bruk.** For å unngå forveksling med dokumentariske bilder og video, og for å verne tilliten til SSBs visuelle kommunikasjon, skal KI ikke brukes til illustrasjoner til ekstern bruk som framstår som fotografier eller filmopptak.
 7. **Bruk ressursene bevisst.** En KI-forespørsel krever mer energi enn et vanlig søk, men kan gi lavere samlet avtrykk dersom den sparer tid. Bruk KI der den gjør en reell forskjell, ikke til enkle oppslag.
 
@@ -68,7 +68,7 @@ Prinsippene gjelder all KI-bruk i SSB. De er krav, ikke råd.
 | **KI-agent** | Et KI-system som kan planlegge og gjennomføre oppgaver i flere steg, bruke verktøy og utføre handlinger på vegne av brukeren uten instruks for hvert steg – for eksempel lese og skrive filer, kjøre kode, sende meldinger eller endre data. Skillet mot KI-assistenter er glidende, og stadig flere assistenter får agentfunksjoner. |
 | **KI-funksjon i andre systemer** | KI som er bygd inn i et system eller en tjeneste SSB bruker til andre formål, for eksempel rekrutterings-, reise- eller fagsystemer. |
 | **Informasjon** | Alt du gir en KI-assistent eller -agent: tekst, tall, tabeller, data, kode, bilder, dokumenter og lydopptak. |
-| **Ekstern KI** | KI-tjenester som SSB ikke har godkjent og avtaleregulert for SSBs informasjon, se punkt 5.1. |
+| **Ekstern KI** | KI-tjenester som SSB ikke har godkjent og avtaleregulert for SSBs informasjon, se [punkt 5.1](#51-ekstern-ki-niva-1). |
 | **SSB-godkjent KI-tjeneste** | En KI-tjeneste SSB har anskaffet og godkjent, med databehandleravtale, risiko- og sårbarhetsanalyse, tilgangsstyring og logging. Tjenesten kan driftes av en leverandør, for eksempel i Microsofts sky. Det avgjørende er avtalene og kontrollen, ikke hvor serverne står. |
 | **Taushetsbelagte opplysninger om statistiske enheter** | Opplysninger om personer, foretak og andre enheter som er samlet inn for offisiell statistikk, jf. statistikkloven § 8. Typisk mikrodata og enkeltopplysninger fra oppgavegivere. |
 | **Upublisert statistikk** | Statistikk, tall og analyser som ennå ikke er publisert, herunder resultater under embargo før publiseringstidspunktet. |
@@ -85,10 +85,10 @@ Du kan bruke ekstern KI til:
 
 - generelle spørsmål, søk og samtaler der du ikke trenger å dele intern informasjon
 - arbeid med tekst og presentasjoner basert på publisert SSB-materiale
-- å lage illustrasjoner, innenfor prinsipp 6 og merkereglene i punkt 7
+- å lage illustrasjoner, innenfor [prinsipp 6](#3-prinsipper) (ingen fotorealistiske bilder) og merkereglene i [punkt 7](#7-merking-og-apenhet)
 - arbeid med kode som ikke inneholder interne detaljer og ikke kjøres på ekte data: oversette mellom språk, skrive, teste, feilsøke, optimalisere og dokumentere
 
-**KI-funksjoner i eksterne systemer.** Noen tjenester SSB bruker, har innebygd KI, for eksempel Webcruiter og Egencia. Bruk funksjonene innenfor det tjenesten er avtalt for, og legg ikke inn mer informasjon enn det som allerede ligger i tjenesten. KI-funksjoner som rangerer, filtrerer eller vurderer jobbsøkere, skal ikke tas i bruk før de er avklart etter punkt 8 – slik bruk er høyrisiko etter KI-forordningen.
+**KI-funksjoner i eksterne systemer.** Noen tjenester SSB bruker, har innebygd KI, for eksempel Webcruiter og Egencia. Bruk funksjonene innenfor det tjenesten er avtalt for, og legg ikke inn mer informasjon enn det som allerede ligger i tjenesten. KI-funksjoner som rangerer, filtrerer eller vurderer jobbsøkere, skal ikke tas i bruk før de er avklart etter [punkt 8](#8-nye-ki-anvendelser-utvikling-og-risikovurdering) – slik bruk er høyrisiko etter KI-forordningen.
 
 ### 5.2 SSB-godkjent KI-tjeneste (nivå 2)
 
@@ -98,7 +98,7 @@ Disse tjenestene kan bygge på de samme språkmodellene som ekstern KI. Forskjel
 |---|---|---|
 | Microsoft Copilot Chat | Tilgjengelig for alle | Ser bare det du selv gir den i samtalen. Søker ikke av seg selv i SSBs filer, e-post eller Teams. |
 | Microsoft 365 Copilot | Under utprøving, ledere og gruppeledere med lisens | Har tilgang til all informasjon du selv har tilgang til i Microsoft 365 (e-post, Teams, SharePoint, OneDrive). [Egne retningslinjer](m365-copilot.md) gjelder. |
-| *[KI-kodeverktøy i Dapla / utviklingsmiljøet]* | *[Må avklares]* | *[Omtales i retningslinjene for KI til koding, punkt 11.]* |
+| *[KI-kodeverktøy i Dapla / utviklingsmiljøet]* | *[Må avklares]* | *[Omtales i [retningslinjene for KI til koding](underliggende/koding.md).]* |
 
 ### 5.3 Tilpassede KI-assistenter (nivå 3)
 
@@ -107,9 +107,9 @@ En tilpasset KI-assistent er laget for et bestemt formål. Vi bestemmer selv dia
 Når du lager en tilpasset assistent:
 
 - Bygg den på en SSB-godkjent plattform.
-- Den kan bare bruke informasjon du selv har tilgang til, og innenfor det informasjonsmatrisen (5.5) tillater for tjenesten.
+- Den kan bare bruke informasjon du selv har tilgang til, og innenfor det [informasjonsmatrisen](#55-informasjonsmatrise) tillater for tjenesten.
 - Du kan bare dele den med personer som har de samme tilgangene som assistenten bygger på.
-- Meld den før den tas i bruk av andre enn deg selv (punkt 8).
+- Meld den før den tas i bruk av andre enn deg selv ([punkt 8](#8-nye-ki-anvendelser-utvikling-og-risikovurdering)).
 
 ### 5.4 KI-agenter
 

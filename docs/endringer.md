@@ -28,7 +28,7 @@ For å unngå å overoppfylle er dette tatt ut av det første utkastet:
 
 - åndsverkloven og arbeidsmiljøloven i listen over regelverk (gjelder uansett)
 - punktet om KI-modeller til allmenne formål (pliktene ligger hos leverandørene)
-- to prinsipper som bare viste videre til punkt 6 og 8, og definisjonene av «KI-system» og «administrativ sone / produksjonssone»
+- to prinsipper som bare viste videre til punkt 6 (forbudt bruk) og punkt 8 (nye anvendelser), og definisjonene av «KI-system» og «administrativ sone / produksjonssone»
 - den egne regelen om enkeltvedtak overfor oppgavegivere (dekkes av forbudet mot at KI treffer avgjørelser om enkeltpersoner)
 - begrunnelsen for det strenge tekstkravet i merking, og avsnittet om arkiv
 - listen over vurderinger ved nye anvendelser (erstattet av én setning)
@@ -43,7 +43,7 @@ Personalmodellen med tre nivåer er beholdt uendret. Endringene:
 | Tittel og 1 | Gjelder alle med lisens, ikke bare ledere | Slipper å skrive om dokumentet når flere får lisens. Det som er særskilt for ledere, står fortsatt. |
 | 1 | Kobling til de overordnede retningslinjene, ansvarssetningen flyttet dit | Unngår to versjoner av samme regel. |
 | 1 | Ny setning om dokumenter som er delt for bredt | Den viktigste nye risikoen ved M365 Copilot (jf. Datatilsynets sandkasse med NTNU). |
-| 2 | «Tillatt bruk» blir «Eksempler på bruk», og det vises til informasjonsmatrisen | Tabellen er ikke uttømmende. Grensene settes av matrisen og punkt 3–4. |
+| 2 | «Tillatt bruk» blir «Eksempler på bruk», og det vises til informasjonsmatrisen | Tabellen er ikke uttømmende. Grensene settes av matrisen og punkt 3–4 i Copilot-retningslinjene. |
 | 3 | Begrunnelse for forbudet på nivå 3 | KI-forordningen vedlegg III, GDPR artikkel 22 og arbeidsmiljøloven kapittel 9. |
 | 4 | «Opplysninger innhentet for offisiell statistikk» blir «opplysninger om statistiske enheter», med eksempel | Samme begrep som i statistikkloven. Viser at slike opplysninger kan ligge i e-post. |
 | 4 | Setningen om «andre KI-tjenester» er tatt ut | Tvetydig – kunne leses som forbud mot godkjente kodeverktøy. |

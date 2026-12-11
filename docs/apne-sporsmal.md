@@ -6,7 +6,7 @@ Spørsmål som må avklares før retningslinjene kan godkjennes.
 
 1. **Hvem godkjenner?** Sikkerhetsmøtet eller DM. Navnet «retningslinjer» forutsetter at dokumentet er bindende.
 2. **Upublisert statistikk i Copilot.** Tidligere tekst tillot «upubliserte data/statistikk/analyser» i integrert KI. Gjelder det også resultater under embargo, og hva betyr det for websøk?
-3. **Godkjente kodeverktøy.** Hvilke KI-kodeverktøy er godkjent i Dapla og utviklingsmiljøet, og hører de hjemme i punkt 5.2 eller i en egen verktøyretningslinje?
+3. **Godkjente kodeverktøy.** Hvilke KI-kodeverktøy er godkjent i Dapla og utviklingsmiljøet, og hører de hjemme i [punkt 5.2](overordnet.md#52-ssb-godkjent-ki-tjeneste-niva-2) eller i en egen verktøyretningslinje?
 4. **Kanal for melding av nye KI-anvendelser.** Kan oversikten fra AI Act-kartleggingen brukes som register?
 5. **Merking av tekst.** Skal grensen «hoveddelen av innholdet» presiseres, og hvem fastsetter merkeformuleringene?
 

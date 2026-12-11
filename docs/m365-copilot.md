@@ -4,11 +4,11 @@
 
 ## 1. Formål og virkeområde
 
-Retningslinjene gjelder for alle i SSB som har lisens til Microsoft 365 Copilot. I første fase gjelder dette ledere og gruppeledere. De publiseres for alle ansatte, slik at også de som ikke har lisens, vet hva Copilot brukes til og hvordan personopplysninger behandles (punkt 9).
+Retningslinjene gjelder for alle i SSB som har lisens til Microsoft 365 Copilot. I første fase gjelder dette ledere og gruppeledere. De publiseres for alle ansatte, slik at også de som ikke har lisens, vet hva Copilot brukes til og hvordan personopplysninger behandles ([punkt 9](#9-slik-behandles-personopplysninger)).
 
 Retningslinjene utfyller [Retningslinjer for bruk av KI i SSB](overordnet.md) og inneholder bare det som er særskilt for Microsoft 365 Copilot. Det som står der – blant annet om ansvar, kvalitetssikring, informasjonsmatrisen, merking, forbudt bruk og avvik – gjelder også her og gjentas ikke.
 
-Copilot har samme tilganger i Microsoft 365 som brukeren, det vil si brukerens e-post, Teams, SharePoint og OneDrive. Copilot gir ingen nye tilganger, men gjør det raskere å finne fram, sammenstille og oppsummere. Det betyr også at dokumenter som er delt for bredt, blir lettere å finne (se punkt 8).
+Copilot har samme tilganger i Microsoft 365 som brukeren, det vil si brukerens e-post, Teams, SharePoint og OneDrive. Copilot gir ingen nye tilganger, men gjør det raskere å finne fram, sammenstille og oppsummere. Det betyr også at dokumenter som er delt for bredt, blir lettere å finne (se [punkt 8](#8-hvis-du-ser-noe-du-ikke-skulle-hatt-tilgang-til)).
 
 ## 2. Eksempler på bruk
 
@@ -16,11 +16,11 @@ Copilot har samme tilganger i Microsoft 365 som brukeren, det vil si brukerens e
 |---|---|
 | E-post | Oppsummere e-posttråder, skrive utkast til svar |
 | Dokumenter og presentasjoner | Utkast, språkvask, omstrukturering, forslag til innhold |
-| Møter | Oppsummering, referat og oppfølgingspunkter fra ordinære arbeidsmøter (se punkt 5) |
+| Møter | Oppsummering, referat og oppfølgingspunkter fra ordinære arbeidsmøter (se [punkt 5](#5-copilot-og-transkripsjon-i-mter)) |
 | Informasjonssøk | Søk i egne og delte dokumenter og områder |
 | Økonomi | Budsjett- og økonomianalyse i Excel |
 
-Microsoft 365 Copilot er en SSB-godkjent KI-tjeneste (nivå 2). [Informasjonsmatrisen](overordnet.md#55-informasjonsmatrise) i de overordnede retningslinjene avgjør hva du kan bruke den til. Kort sagt kan du bruke interne arbeidsdokumenter og administrativ informasjon, men ikke taushetsbelagte opplysninger om statistiske enheter eller særlige kategorier personopplysninger (punkt 4).
+Microsoft 365 Copilot er en SSB-godkjent KI-tjeneste (nivå 2). [Informasjonsmatrisen](overordnet.md#55-informasjonsmatrise) i de overordnede retningslinjene avgjør hva du kan bruke den til. Kort sagt kan du bruke interne arbeidsdokumenter og administrativ informasjon, men ikke taushetsbelagte opplysninger om statistiske enheter eller særlige kategorier personopplysninger ([punkt 4](#4-forbudt-bruk)).
 
 Ta bare med personopplysninger i instruksen (prompten) når oppgaven krever det.
 
@@ -44,11 +44,11 @@ Copilot skal ikke brukes til:
 
 - kontroll, overvåking eller kartlegging av enkeltansatte, for eksempel «hva har X jobbet med siste måned» eller «hvem bidro minst i møtet»
 - å utlede følelser, holdninger eller personlige egenskaper hos enkeltpersoner
-- personalarbeid på nivå 3 (punkt 3)
+- personalarbeid på nivå 3 ([punkt 3](#3-personalarbeid))
 - taushetsbelagte opplysninger om statistiske enheter (statistikkloven § 8), for eksempel enkeltopplysninger fra oppgavegivere i e-post eller dokumenter
 - å treffe avgjørelser om enkeltpersoner. Beslutninger tas av leder eller HR.
 
-Tredjeparts tillegg og agenter i Copilot er slått av *[må bekreftes]*. De skal ikke slås på uten avklaring etter de overordnede retningslinjene punkt 5.4 og 8.
+Tredjeparts tillegg og agenter i Copilot er slått av *[må bekreftes]*. De skal ikke slås på uten avklaring etter de overordnede retningslinjene, [punkt 5.4](overordnet.md#54-ki-agenter) (KI-agenter) og [punkt 8](overordnet.md#8-nye-ki-anvendelser-utvikling-og-risikovurdering) (nye KI-anvendelser).
 
 Du skal ikke bruke Copilot til å behandle særlige kategorier personopplysninger etter personvernforordningen artikkel 9, som helseopplysninger og fagforeningsmedlemskap. Copilot kan likevel finne slike opplysninger i e-post og dokumenter du har tilgang til, for eksempel fra sykefraværsoppfølging. Be ikke Copilot søke etter, oppsummere eller sammenstille slike opplysninger.
 
@@ -91,11 +91,11 @@ Dette punktet er informasjon til alle ansatte etter personvernforordningen artik
 |---|---|
 | Behandlingsansvarlig | Statistisk sentralbyrå (SSB) |
 | Formål | Å effektivisere arbeidet til ansatte med lisens med saksbehandling, administrasjon, møter og informasjonssøk |
-| Behandlingsgrunnlag | Personvernforordningen art. 6 nr. 1 bokstav e (oppgaver SSB er pålagt) og bokstav c (arbeidsgiverplikter). For særlige kategorier, som helseopplysninger: art. 9 nr. 2 bokstav b, jf. personopplysningsloven § 6. Grunnlaget for særlige kategorier gjelder opplysninger Copilot får tilgang til fordi de ligger i e-post og dokumenter, ikke aktiv bruk (se punkt 4). |
+| Behandlingsgrunnlag | Personvernforordningen art. 6 nr. 1 bokstav e (oppgaver SSB er pålagt) og bokstav c (arbeidsgiverplikter). For særlige kategorier, som helseopplysninger: art. 9 nr. 2 bokstav b, jf. personopplysningsloven § 6. Grunnlaget for særlige kategorier gjelder opplysninger Copilot får tilgang til fordi de ligger i e-post og dokumenter, ikke aktiv bruk (se [punkt 4](#4-forbudt-bruk)). |
 | Hvilke opplysninger | Innhold i e-post, chat, møter, kalender og dokumenter som brukeren har tilgang til. I tillegg instrukser, Copilot-svar, møtetranskripsjoner og logger |
 | Hvem ser hva | Bare brukeren ser sine egne Copilot-samtaler. Administratorer kan få tilgang etter SSBs rutine for innsyn i ansattes e-post |
 | Lagring | Instrukser og svar lagres i brukerens postboks i SSBs M365-tenant og slettes etter SSBs loggpolicy (*[antall]* dager). Møtetranskripsjoner lagres hos møtearrangøren i *[antall]* dager |
-| Databehandler | Microsoft Ireland Operations Ltd., med behandling innenfor EU/EØS (EU Data Boundary). Websøk mot Bing er unntatt, se punkt 6 |
+| Databehandler | Microsoft Ireland Operations Ltd., med behandling innenfor EU/EØS (EU Data Boundary). Websøk mot Bing er unntatt, se [punkt 6](#6-websk) |
 | Personvernkonsekvensvurdering (DPIA) | *[Henvisning til gjennomført DPIA og dato]* |
 | Dine rettigheter | Innsyn, retting, sletting, begrensning og innsigelse (personvernforordningen art. 15 til 18 og 21). Du kan klage til Datatilsynet |
 | Kontakt | Personvernombudet i SSB: *[e-postadresse]* |
@@ -106,4 +106,4 @@ Brudd på retningslinjene følges opp etter SSBs ordinære rutiner. Spørsmål o
 
 ## 11. Opplæring
 
-Alle som skal ta i bruk Microsoft 365 Copilot, skal gjennomføre opplæring før Copilot tas i bruk, jf. kravet til KI-kompetanse i KI-forordningen artikkel 4 og de [overordnede retningslinjene](overordnet.md#9-kompetanse) punkt 9. *[Henvisning til kurset.]*
+Alle som skal ta i bruk Microsoft 365 Copilot, skal gjennomføre opplæring før Copilot tas i bruk, jf. kravet til KI-kompetanse i KI-forordningen artikkel 4 og de overordnede retningslinjene, [punkt 9](overordnet.md#9-kompetanse) (kompetanse). *[Henvisning til kurset.]*

@@ -24,7 +24,7 @@ Nettstedet samler arbeidet med å rydde i SSBs retningslinjer for KI. I dag har 
 
 ## Hvor bør du begynne?
 
-- **Skal du gi innspill på helheten?** Les de [overordnede retningslinjene](overordnet.md), særlig informasjonsmatrisen i punkt 5.5. Det er der de viktigste valgene er gjort.
+- **Skal du gi innspill på helheten?** Les de [overordnede retningslinjene](overordnet.md), særlig [informasjonsmatrisen](overordnet.md#55-informasjonsmatrise) i punkt 5.5. Det er der de viktigste valgene er gjort.
 - **Har du sett det første Copilot-utkastet?** Les [endringer og begrunnelser](endringer.md) først, deretter den [nye Copilot-teksten](m365-copilot.md).
 - **Skal du skrive en av de underliggende?** Start med [skissen](underliggende/index.md) for ditt område, og husk at det overordnede ikke skal gjentas.
 - **Vil du vite hva som ikke er avklart?** Se [åpne spørsmål](apne-sporsmal.md).
