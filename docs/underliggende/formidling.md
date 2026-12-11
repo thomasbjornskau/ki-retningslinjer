@@ -3,7 +3,7 @@
 <span class="status vurderes">Skisse, behov vurderes</span> Forslag til kapitler.
 
 !!! note "Vurdering"
-    Behovet er reelt. Formidling er der SSBs troverdighet står mest på spill, og merkereglene i det overordnede dokumentet trenger praktisk utdyping.
+    Behovet er reelt. Formidling er der SSBs troverdighet står mest på spill, og kravene om ansvar og kildekontroll trenger praktisk utdyping for publisering.
 
 ## 1. Formål og virkeområde
 
@@ -11,7 +11,7 @@ Omfatter artikler, statistikkbanken, ssb.no, sosiale medier, presse, presentasjo
 
 ## 2. Tekst
 
-Utkast, språkvask, klarspråk og omskriving. Grensen for når tekst skal merkes, med eksempler.
+Utkast, språkvask, klarspråk og omskriving. Redaksjonelt ansvar og gjennomgang før publisering, siden det er det som gjør at KI-assistert tekst ikke må merkes.
 
 ## 3. Oversettelse og målform
 
@@ -19,7 +19,7 @@ Kvalitetskontroll av engelsk og nynorsk. Samisk skal alltid kontrolleres av noen
 
 ## 4. Grafikk og illustrasjoner
 
-Hva som er en KI-generert illustrasjon og hva som er en datadrevet figur. Forbudet mot fotorealistiske bilder, merkeformuleringer, alt-tekst og universell utforming.
+Hva som er en KI-generert illustrasjon og hva som er en datadrevet figur eller animasjon. Forbudet mot fotorealistiske bilder, når innhold kan oppfattes som ekte og må merkes, alt-tekst og universell utforming.
 
 ## 5. Tall og fakta
 

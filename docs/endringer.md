@@ -19,7 +19,7 @@ Denne siden forklarer hva som er endret fra dokumentene vi startet med, og hvorf
 - **Tilpassede assistenter fikk tilbake reglene sine.** I 2025-versjonen sto de under feil overskrift, i 2026-utkastet var de borte.
 - **Agentregelen ser på mer enn data.** Den vurderer nå data, handlinger, tilganger og hvor agenten kjører. En agent som bare ser offentlig informasjon, kan likevel sende e-post eller kjøre kode. Kravet om avklaring er avgrenset til SSBs systemer, SSB-kontoer, intern informasjon og SSB-maskiner, slik at det ikke rammer agenter som publiserer offentlig innhold på private kontoer (se [åpne spørsmål](apne-sporsmal.md)).
 - **Høyrisiko i eksterne systemer.** KI som rangerer jobbsøkere i rekrutteringssystemer er høyrisiko etter KI-forordningen. Det er nå tatt med.
-- **Merking av grafikk avgrenset.** «Grafikk skal merkes» ville omfattet alle diagrammer der koden er skrevet med KI-hjelp. Nå gjelder det bare KI-generert bildeinnhold.
+- **Merking på nivå med loven.** Den gamle veilederen krevde merking av all KI-laget «grafikk og video», og arbeidsutkastet la til et krav om å merke redigert tekst. Begge gikk lenger enn KI-forordningen, og kravet om grafikk ville også omfattet diagrammer og animasjoner tegnet med kode. Nå kreves merking bare der forordningen krever det: innhold som kan oppfattes som ekte (deepfakes) og chatboter for publikum. Vekten ligger på ansvar og kildekontroll.
 - **Nytt:** KI-forordningen, kompetanse, avvik, melding av nye anvendelser, forbudt bruk og oversikt over underliggende retningslinjer. Tekstboksene som var bilder, er gjort om til tekst.
 
 ### Forenklinger etter første gjennomlesning
@@ -30,7 +30,7 @@ For å unngå å overoppfylle er dette tatt ut av det første utkastet:
 - punktet om KI-modeller til allmenne formål (pliktene ligger hos leverandørene)
 - to prinsipper som bare viste videre til punkt 6 (forbudt bruk) og punkt 8 (nye anvendelser), og definisjonene av «KI-system» og «administrativ sone / produksjonssone»
 - den egne regelen om enkeltvedtak overfor oppgavegivere (dekkes av forbudet mot at KI treffer avgjørelser om enkeltpersoner)
-- begrunnelsen for det strenge tekstkravet i merking, og avsnittet om arkiv
+- avsnittet om arkiv
 - listen over vurderinger ved nye anvendelser (erstattet av én setning)
 - ett avvikseksempel og omtalen av personvernombudet
 

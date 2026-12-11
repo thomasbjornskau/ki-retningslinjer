@@ -85,7 +85,7 @@ Du kan bruke ekstern KI til:
 
 - generelle spørsmål, søk og samtaler der du ikke trenger å dele intern informasjon
 - arbeid med tekst og presentasjoner basert på publisert SSB-materiale
-- å lage illustrasjoner, innenfor [prinsipp 6](#3-prinsipper) (ingen fotorealistiske bilder) og merkereglene i [punkt 7](#7-merking-og-apenhet)
+- å lage illustrasjoner, innenfor [prinsipp 6](#3-prinsipper) (ingen fotorealistiske bilder) og [punkt 7](#7-merking-og-apenhet) (merking og åpenhet)
 - arbeid med kode som ikke inneholder interne detaljer og ikke kjøres på ekte data: oversette mellom språk, skrive, teste, feilsøke, optimalisere og dokumentere
 
 **KI-funksjoner i eksterne systemer.** Noen tjenester SSB bruker, har innebygd KI, for eksempel Webcruiter og Egencia. Bruk funksjonene innenfor det tjenesten er avtalt for, og legg ikke inn mer informasjon enn det som allerede ligger i tjenesten. KI-funksjoner som rangerer, filtrerer eller vurderer jobbsøkere, skal ikke tas i bruk før de er avklart etter [punkt 8](#8-nye-ki-anvendelser-utvikling-og-risikovurdering) – slik bruk er høyrisiko etter KI-forordningen.
@@ -145,18 +145,26 @@ Følgende er ikke tillatt, uansett verktøy:
 
 ## 7. Merking og åpenhet
 
-Når KI brukes til innhold som formidles til eksterne, må vi vurdere om det skal merkes. Oversikten under er ikke uttømmende; vurder i hvert tilfelle.
+Det viktigste er ikke merkingen, men at innholdet er riktig. Du har ansvaret for det du bruker videre, og fakta, tall og kilder skal kontrolleres ([prinsipp 1 og 2](#3-prinsipper)). Det gjelder uansett om innholdet er merket.
 
-| Du trenger ikke merke når du bruker KI til | Du skal merke når du bruker KI til |
-|---|---|
-| Oversettelse og språkvask | Bilder, illustrasjoner, grafikk, video, lyd og animasjon som er generert av KI |
-| Sammendrag og forkortelser | Tekster som publiseres eksternt der hoveddelen av innholdet er generert av KI, selv om teksten er gjennomgått, kontrollert og redigert av en ansatt |
-| Dialog, sparring og idémyldring | Chatboter og assistenter SSB tilbyr eksterne brukere: brukerne skal vite at de samhandler med KI |
-| Faktainformasjon du har kontrollert | |
-| Arbeid med kode | |
-| Figurer og diagrammer som tegnes fra data med kode, også når koden er skrevet med KI-hjelp | |
+SSB merker ikke strengere enn KI-forordningen krever. Du **skal** merke:
 
-*[Formuleringer for merking fastsettes av kommunikasjonsavdelingen.]*
+| Innhold | Hva som kreves | Grunnlag |
+|---|---|---|
+| Bilder, video og lyd laget av en KI-modell som ligner ekte personer, steder, gjenstander eller hendelser og kan oppfattes som ekte | Opplys tydelig at innholdet er kunstig laget eller manipulert | KI-forordningen artikkel 50 nr. 4 |
+| Chatboter og assistenter SSB tilbyr eksterne brukere | Brukerne skal vite at de samhandler med KI | KI-forordningen artikkel 50 nr. 1 |
+
+Du trenger **ikke** merke:
+
+- tekst SSB publiserer, når den er gjennomgått av en ansatt og SSB har redaksjonelt ansvar for den – også når KI har skrevet store deler av den (artikkel 50 nr. 4 andre ledd)
+- oversettelse, språkvask, sammendrag, sparring og idémyldring
+- arbeid med kode
+- figurer, diagrammer og animasjoner som tegnes med kode fra data eller fra en tegning du har bestemt, også når koden er skrevet med KI-hjelp
+- illustrasjoner som tydelig ikke framstår som ekte, som tegninger og ikoner
+
+Fotorealistiske KI-bilder skal uansett ikke brukes eksternt ([prinsipp 6](#3-prinsipper)).
+
+Utover dette kan du opplyse om KI-bruk der det er naturlig, for eksempel i en metodebeskrivelse. Internt gjelder prinsipp 5: fortell kolleger når KI har hatt en vesentlig rolle. *[Eventuelle faste formuleringer fastsettes av kommunikasjonsavdelingen.]*
 
 ## 8. Nye KI-anvendelser, utvikling og risikovurdering
 
