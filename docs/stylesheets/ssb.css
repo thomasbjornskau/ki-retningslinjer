@@ -1,0 +1,22 @@
+:root {
+  --md-primary-fg-color: #274246;
+  --md-primary-fg-color--light: #3d5f63;
+  --md-primary-fg-color--dark: #1a2e31;
+  --md-accent-fg-color: #00824d;
+}
+.md-grid { max-width: 1440px; }
+.md-typeset > p, .md-typeset > ul, .md-typeset > ol,
+.md-typeset > h1, .md-typeset > h2, .md-typeset > h3,
+.md-typeset > .admonition, .md-typeset > details { max-width: 46rem; }
+.md-typeset table:not([class]) { font-size: .72rem; }
+.md-typeset table:not([class]) th { background: #e6eef2; color: #1a2e31; }
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th { background: #2c3d40; color: #e6eef2; }
+.figur { margin: 1.5rem 0; }
+.figur img { background: #fff; border: 1px solid #d0d7da; padding: .5rem; border-radius: 4px; max-width: 100%; }
+.status { display: inline-block; font-size: .68rem; padding: .1rem .5rem; border-radius: 1rem; background: #e6eef2; color: #274246; font-weight: 600; }
+.status.utkast { background: #fff3d6; color: #6b4b00; }
+.status.planlagt { background: #e8f3ec; color: #00593a; }
+.status.vurderes { background: #eee; color: #555; }
+.apen { background: #fff8e5; padding: 0 .2rem; border-radius: 2px; }
+[data-md-color-scheme="slate"] .apen { background: #4a3f1c; }
+@media print { .md-header, .md-sidebar, .md-footer { display: none; } }

@@ -1,0 +1,68 @@
+site_name: KI-retningslinjer i SSB
+site_description: Arbeidsutkast til retningslinjer for bruk av kunstig intelligens i Statistisk sentralbyrå
+site_url: https://thomasbjornskau.github.io/ki-retningslinjer/
+repo_url: https://github.com/thomasbjornskau/ki-retningslinjer
+repo_name: ki-retningslinjer
+use_directory_urls: false
+copyright: Arbeidsutkast – ikke godkjent. Ikke gjeldende retningslinjer i SSB.
+
+theme:
+  name: material
+  language: nb
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - toc.integrate
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Mørk visning
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Lys visning
+
+extra_css:
+  - stylesheets/ssb.css
+
+plugins:
+  - search:
+      lang: ["no"]
+
+markdown_extensions:
+  - tables
+  - footnotes
+  - attr_list
+  - md_in_html
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.magiclink
+  - toc:
+      permalink: true
+
+nav:
+  - Forside: index.md
+  - Retningslinjer:
+      - Retningslinjer for bruk av KI i SSB: overordnet.md
+      - Microsoft 365 Copilot: m365-copilot.md
+  - Planlagte retningslinjer:
+      - underliggende/index.md
+      - KI til koding i statistikkproduksjon: underliggende/koding.md
+      - KI i utvikling (avdeling 700): underliggende/utvikling.md
+      - KI i forskning: underliggende/forskning.md
+      - KI i formidling: underliggende/formidling.md
+      - KI og maskinlæring som metode: underliggende/metode.md
+  - Om arbeidet:
+      - Endringer og begrunnelser: endringer.md
+      - Åpne spørsmål: apne-sporsmal.md
+      - Kilder og regelverk: kilder.md

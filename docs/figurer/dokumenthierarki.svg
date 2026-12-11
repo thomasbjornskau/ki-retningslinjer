@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Open Sans, Arial, sans-serif">
+  <title>Dokumenthierarkiet for KI-retningslinjer i SSB</title>
+  <desc>Overordnede retningslinjer øverst. Under dem to typer underliggende retningslinjer: verktøyretningslinjer og bruksområderetningslinjer.</desc>
+  <rect width="1200" height="560" fill="#fff"/>
+  <text x="40" y="52" font-size="30" font-weight="700" fill="#274246">Ett overordnet dokument, to typer underliggende</text>
+  <text x="40" y="84" font-size="18" fill="#555">De underliggende kan stramme inn, ikke åpne opp. Ingen gjentar det overordnede.</text>
+
+  <!-- top -->
+  <rect x="330" y="112" width="540" height="92" rx="8" fill="#274246"/>
+  <text x="600" y="152" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">Retningslinjer for bruk av KI i SSB</text>
+  <text x="600" y="181" font-size="16" fill="#d6e2e4" text-anchor="middle">prinsipper · verktøytyper · informasjonsmatrise · forbud · merking · avvik</text>
+
+  <!-- connectors -->
+  <path d="M600 204 V240 M300 240 H900 M300 240 V272 M900 240 V272" stroke="#274246" stroke-width="2.5" fill="none"/>
+
+  <!-- tool column -->
+  <text x="300" y="296" font-size="19" font-weight="700" fill="#274246" text-anchor="middle">Verktøy</text>
+  <text x="300" y="320" font-size="15" fill="#555" text-anchor="middle">hva verktøyet ser og hvordan det er satt opp</text>
+  <rect x="110" y="340" width="380" height="58" rx="6" fill="#fff" stroke="#274246" stroke-width="2"/>
+  <text x="130" y="375" font-size="17" fill="#222">Microsoft 365 Copilot</text>
+  <text x="470" y="375" font-size="14" fill="#6b4b00" text-anchor="end">utkast</text>
+  <rect x="110" y="410" width="380" height="58" rx="6" fill="#fff" stroke="#274246" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="130" y="445" font-size="17" fill="#222">KI-kodeverktøy</text>
+  <text x="470" y="445" font-size="14" fill="#555" text-anchor="end">foreslått</text>
+
+  <!-- use column -->
+  <text x="900" y="296" font-size="19" font-weight="700" fill="#00824d" text-anchor="middle">Bruksområder</text>
+  <text x="900" y="320" font-size="15" fill="#555" text-anchor="middle">god og forsvarlig praksis i et bestemt arbeid</text>
+  <g font-size="16" fill="#222">
+    <rect x="690" y="340" width="420" height="36" rx="5" fill="#fff" stroke="#00824d" stroke-width="2"/>
+    <text x="706" y="364">Koding i statistikkproduksjon</text><text x="1096" y="364" font-size="13" fill="#00593a" text-anchor="end">planlagt</text>
+    <rect x="690" y="384" width="420" height="36" rx="5" fill="#fff" stroke="#00824d" stroke-width="2"/>
+    <text x="706" y="408">Utvikling i avdeling 700</text><text x="1096" y="408" font-size="13" fill="#00593a" text-anchor="end">planlagt</text>
+    <rect x="690" y="428" width="420" height="36" rx="5" fill="#fff" stroke="#00824d" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="706" y="452">Forskning</text><text x="1096" y="452" font-size="13" fill="#555" text-anchor="end">behov vurderes</text>
+    <rect x="690" y="472" width="420" height="36" rx="5" fill="#fff" stroke="#00824d" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="706" y="496">Formidling</text><text x="1096" y="496" font-size="13" fill="#555" text-anchor="end">behov vurderes</text>
+    <rect x="690" y="516" width="420" height="36" rx="5" fill="#fff" stroke="#00824d" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="706" y="540">KI og maskinlæring som metode</text><text x="1096" y="540" font-size="13" fill="#555" text-anchor="end">foreslått</text>
+  </g>
+  <text x="110" y="510" font-size="14" fill="#555">Heltrukken ramme: utkast eller planlagt.</text>
+  <text x="110" y="532" font-size="14" fill="#555">Stiplet ramme: behovet er ikke avklart.</text>
+</svg>
