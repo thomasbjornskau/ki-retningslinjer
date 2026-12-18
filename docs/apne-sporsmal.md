@@ -21,8 +21,16 @@ Spørsmål som må avklares før retningslinjene kan godkjennes.
 6. Hvem har ansvar for å rydde i tilganger i Teams og SharePoint før Copilot tas i bruk?
 7. Lagringstider for instrukser, svar og transkripsjoner.
 
+## KI i formidling
+
+1. **Eier.** Er det kommunikasjonsavdelingen, og hvem reviderer?
+2. **Åpenhetsside på ssb.no.** Skal SSB publisere en side om hvordan vi bruker KI i formidlingen, slik Statistics Canada og ABS gjør? Utkastet forutsetter det i stedet for merking av hvert innhold.
+3. **Bilder av mennesker.** Er forbudet mot KI-genererte personer som illustrerer befolkningsgrupper riktig avgrenset?
+4. **Overvåking av KI-tjenester.** Hvem skal følge med på hvordan ChatGPT, Copilot og andre gjengir SSBs tall, og hvor ofte?
+5. **Chatbot på ssb.no.** Hvem har redaksjonelt ansvar for svarene?
+
 ## Underliggende retningslinjer
 
 1. Skal KI-kodeverktøy bli en egen verktøyretningslinje?
-2. Trenger forskning og formidling egne retningslinjer, eller holder det med et punkt i det overordnede?
+2. Trenger forskning en egen retningslinje, eller holder det med et punkt i det overordnede? (Formidling har nå et førsteutkast.)
 3. Hvem eier retningslinjen for KI og maskinlæring som metode?

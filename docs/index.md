@@ -19,7 +19,7 @@ Nettstedet samler arbeidet med å rydde i SSBs retningslinjer for KI. I dag har 
 | [KI til koding i statistikkproduksjon](underliggende/koding.md) | Hvordan bruker vi KI i kode som lager statistikk? | Statistikere og metodefolk | <span class="status planlagt">Skisse</span> |
 | [KI i utvikling (avdeling 700)](underliggende/utvikling.md) | Hvordan bruker vi KI når vi lager systemer og plattformer? | Utviklere og IT | <span class="status planlagt">Skisse</span> |
 | [KI i forskning](underliggende/forskning.md) | Hva er særskilt for forskning, publisering og fagfellevurdering? | Forskere | <span class="status vurderes">Skisse, behov vurderes</span> |
-| [KI i formidling](underliggende/formidling.md) | Hvordan verner vi tilliten til det vi publiserer? | Formidling og fagseksjoner | <span class="status vurderes">Skisse, behov vurderes</span> |
+| [KI i formidling](underliggende/formidling.md) | Hvilke etiske spørsmål reiser KI i formidlingen, og hvordan verner vi tilliten? | Kommunikasjon og fagseksjoner | <span class="status utkast">Førsteutkast</span> |
 | [KI og maskinlæring som metode](underliggende/metode.md) | Hva kreves når en modell blir en del av statistikken? | Metode og fagseksjoner | <span class="status vurderes">Skisse, foreslått</span> |
 
 ## Hvor bør du begynne?

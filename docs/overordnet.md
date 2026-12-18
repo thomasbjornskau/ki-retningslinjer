@@ -199,7 +199,7 @@ Ikke slett samtaler, logger eller filer før avviket er avklart.
 | [Bruk av KI til koding i statistikkproduksjon](underliggende/koding.md) | Bruksområde | Planlagt |
 | [Bruk av KI i utvikling (avdeling 700 IT)](underliggende/utvikling.md) | Bruksområde | Planlagt |
 | [Bruk av KI i forskning](underliggende/forskning.md) | Bruksområde | Behov vurderes |
-| [Bruk av KI i formidling](underliggende/formidling.md) | Bruksområde | Behov vurderes |
+| [Bruk av KI i formidling](underliggende/formidling.md) | Bruksområde | Førsteutkast |
 | [KI og maskinlæring som metode i statistikkproduksjon](underliggende/metode.md) | Bruksområde | Foreslått, behov vurderes |
 
 *Verktøyretningslinjer beskriver hva et bestemt verktøy ser og kan, og hvordan det er satt opp i SSB. Bruksområderetningslinjer beskriver god og forsvarlig praksis i et bestemt arbeid, uavhengig av verktøy. Ingen av dem gjentar det som står her.*

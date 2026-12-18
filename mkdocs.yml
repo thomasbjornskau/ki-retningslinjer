@@ -47,6 +47,8 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.superfences
   - pymdownx.magiclink
+  - pymdownx.tasklist:
+      custom_checkbox: true
   - toc:
       permalink: true
 
@@ -60,7 +62,7 @@ nav:
       - KI til koding i statistikkproduksjon: underliggende/koding.md
       - KI i utvikling (avdeling 700): underliggende/utvikling.md
       - KI i forskning: underliggende/forskning.md
-      - KI i formidling: underliggende/formidling.md
+      - KI i formidling (førsteutkast): underliggende/formidling.md
       - KI og maskinlæring som metode: underliggende/metode.md
   - Om arbeidet:
       - Endringer og begrunnelser: endringer.md
